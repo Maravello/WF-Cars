@@ -1,0 +1,8 @@
+D:\WFACars\WFACars\bin\Release\WFACars.exe
+D:\WFACars\WFACars\bin\Release\WFACars.exe.config
+D:\WFACars\WFACars\bin\Release\MySql.Data.dll
+D:\WFACars\WFACars\obj\Release\WFACars.Form1.resources
+D:\WFACars\WFACars\obj\Release\WFACars.Properties.Resources.resources
+D:\WFACars\WFACars\obj\Release\WFACars.csproj.GenerateResource.Cache
+D:\WFACars\WFACars\obj\Release\WFACars.exe
+D:\WFACars\WFACars\obj\Release\WFACars.pdb

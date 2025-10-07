@@ -1,0 +1,9 @@
+D:\WFACars\WFACars\bin\Debug\WFACars.exe.config
+D:\WFACars\WFACars\bin\Debug\WFACars.exe
+D:\WFACars\WFACars\bin\Debug\WFACars.pdb
+D:\WFACars\WFACars\obj\Debug\WFACars.csprojResolveAssemblyReference.cache
+D:\WFACars\WFACars\obj\Debug\WFACars.Form1.resources
+D:\WFACars\WFACars\obj\Debug\WFACars.Properties.Resources.resources
+D:\WFACars\WFACars\obj\Debug\WFACars.csproj.GenerateResource.Cache
+D:\WFACars\WFACars\obj\Debug\WFACars.exe
+D:\WFACars\WFACars\obj\Debug\WFACars.pdb
