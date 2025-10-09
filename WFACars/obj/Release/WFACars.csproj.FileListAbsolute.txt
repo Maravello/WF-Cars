@@ -6,3 +6,8 @@ D:\WFACars\WFACars\obj\Release\WFACars.Properties.Resources.resources
 D:\WFACars\WFACars\obj\Release\WFACars.csproj.GenerateResource.Cache
 D:\WFACars\WFACars\obj\Release\WFACars.exe
 D:\WFACars\WFACars\obj\Release\WFACars.pdb
+D:\WFACars\WFACars\bin\Release\WFACars.pdb
+D:\WFACars\WFACars\obj\Release\WFACars.csproj.AssemblyReference.cache
+D:\WFACars\WFACars\obj\Release\WFACars.exe.config
+D:\WFACars\WFACars\obj\Release\WFACars.csproj.CoreCompileInputs.cache
+D:\WFACars\WFACars\obj\Release\WFACars.csproj.Up2Date
