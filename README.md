@@ -24,16 +24,9 @@ L’objectif est de disposer d’un outil simple pour suivre les voitures (par e
 
 ---
 
-## Technologies utilisées
-
-- Langage / framework (ex. : JavaScript / Python / Java / etc.)  
-- Base de données (ex. : SQLite, MySQL, PostgreSQL, etc.)  
-- Interface utilisateur (ex. : ligne de commande, web, mobile)  
-
----
-
 ## Démarrage rapide
 
 1. Cloner le dépôt :  
    ```bash
    git clone https://github.com/Maravello/WF-Cars.git
+
